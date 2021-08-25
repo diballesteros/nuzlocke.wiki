@@ -6,8 +6,10 @@ The Nuzlocke tracker is an ap to track and record nuzlocke encounters and pokemo
 
 # Built with
 
-* UI Library/Framework: [React](https://reactjs.org/)
+* Framework: [Create-React-App](https://create-react-app.dev/)
+* UI Library: [React](https://reactjs.org/)
 * Language: [Typescript](https://www.typescriptlang.org/)
 * Styling: [CSS Modules](https://github.com/css-modules/css-modules) with [SASS](https://sass-lang.com/)
 * State Management: [Zustand](https://github.com/pmndrs/zustand)
 * Component Library: [Semantic UI](https://react.semantic-ui.com/)
+* Testing: [Cypress](https://www.cypress.io/)
