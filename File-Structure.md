@@ -34,7 +34,6 @@ Structure:
 
 ```bash
 import React from 'react';
-import PropTypes from 'prop-types';
 import styles from './ComponentName.module.scss';
 
 const ComponentName: React.FC = () => {
@@ -42,8 +41,6 @@ const ComponentName: React.FC = () => {
     <div></div>
   )
 };
-
-ComponentName.propTypes = {};
 
 export default ComponentName;
 ```
