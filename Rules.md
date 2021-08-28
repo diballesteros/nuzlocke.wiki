@@ -14,4 +14,4 @@ The rules can be moved up and down, edited and deleted
 
 # Smart Rules
 
-Rules that validate if the encounter pertains to a generation, type or is under a maximum level specified. The validation occurs in the encounter itself.
+Rules that validate if the encounter pertains to a generation, type or is under a maximum level specified. The validation occurs in the encounter itself in Pokemon.tsx
