@@ -2,7 +2,7 @@ Welcome to the Nuzlocke Tracker wiki!
 
 # About 
 
-The Nuzlocke tracker is an ap to track and record nuzlocke encounters and pokemon. Including level caps, custom games, all routes, and pokémon up to generation 8.
+The Nuzlocke tracker is an app to track and record nuzlocke encounters and pokemon. Including level caps, custom games, all routes, and pokémon up to generation 8.
 
 # Built with
 
