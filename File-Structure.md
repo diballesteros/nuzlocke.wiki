@@ -22,6 +22,10 @@ Globally used styles
 ### svgs
 SVG files, should not have any global class names
 
+## common
+
+Components that can be reused and don't contain any business logic. Should include a *.test.tsx unit test (Made with React-Testing-Library)
+
 ## components
 
 React components. Every folder contains the following files:
@@ -48,6 +52,10 @@ export default ComponentName;
 ### *.module.scss
 
 CSS module SASS file
+
+### elements
+
+If the component has subelements that only pertain to that component it may have an elements folder with it's children
 
 ## constants
 
