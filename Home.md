@@ -12,4 +12,4 @@ The Nuzlocke tracker is an app to track and record nuzlocke encounters and pokem
 * Styling: [CSS Modules](https://github.com/css-modules/css-modules) with [SASS](https://sass-lang.com/)
 * State Management: [Zustand](https://github.com/pmndrs/zustand)
 * Component Library: [Semantic UI](https://react.semantic-ui.com/)
-* Testing: [Cypress](https://www.cypress.io/)
+* Testing: [Cypress](https://www.cypress.io/) and [Reacting-Testing-Library](https://testing-library.com/docs/react-testing-library/intro/)
