@@ -4,6 +4,18 @@ PkHex is a Pokémon Save File Editor with a load of functionalities:
 
 [https://projectpokemon.org/home/files/file/1-pkhex/](https://projectpokemon.org/home/files/file/1-pkhex/)
 
+First, download the executable from the previous link:
+
+![Imgur Image](https://imgur.com/ix6XP2D.jpg)
+
+Then open up the executable:
+
+![Imgur Image](https://imgur.com/i4QsC4b.jpg)
+
+Click on File > Open and locate the game's save file:
+
+![Imgur Image](https://imgur.com/DvbmemY.jpg)
+
 Seeing all Pokémon that were captured, by box, is one of the core features:
 
 ![Imgur Image](https://imgur.com/njI9pcT.jpg)
@@ -21,3 +33,5 @@ In the new window simply click the x to close out the window to be prompted to c
 Afterward, you can select the Import Game by CSV option, upload the file and apply the changes:
 
 ![Imgur Image](https://imgur.com/5YEo3tD.jpg)
+
+Congrats! Your pokémon should now be successfully imported into the tracker.
