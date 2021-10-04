@@ -39,8 +39,8 @@ You will be prompted to copy the table as a formatted table:
 
 ![Imgur Image](https://imgur.com/Hjj2EBq.jpg)
 
-Afterward, you can select the Import Game by Table option, copy the text and apply the changes:
+Afterward, you can select the Import Game by Table option, paste the text and apply the changes:
 
 ![Imgur Image](https://imgur.com/UV7bDJ6.jpg)
 
-Congrats! Your pokémon should be correctly imported now.
+Congrats! Your pokémon should be correctly imported.
