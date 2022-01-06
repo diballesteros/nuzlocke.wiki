@@ -1,0 +1,11 @@
+# TLDR
+This app use's your *primary* browser's local storage to store the data from all the nuzlocke runs in the tracker. This does not manipulate or touch files on your computer! Think of it as cookies in the browser. **Local**, in this case, means it is local to the browser itself. Take a look at this link to better understand how local storage works:
+
+https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage
+
+# LocalStorage
+localStorage has no expiration date in the browser's cache so it's perfect for storing the data of the nuzlocke tracker. This way if you close the app or the browser the data will remain! However, if you ever clear the cache of your browser. For example by selecting the following option in Google Chrome:
+
+More tools > Clear browsing data...
+
+In fact, the export/import features of the app directly use this localStorage! When exported and imported it looks at the data that is in localStorage.
