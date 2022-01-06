@@ -1,5 +1,5 @@
 # TLDR
-This app use's your *primary* browser's local storage to store the data from all the nuzlocke runs in the tracker. This does not manipulate or touch files on your computer! Think of it as cookies in the browser. **Local**, in this case, means it is local to the browser itself. Take a look at this link to better understand how local storage works:
+This app use's your *primary* browser's local storage to store the data from all the nuzlocke runs in the tracker. This does not manipulate, touch or create files on your computer nor does it have any sort of access to anything on your computer or mobile phone! Think of it as cookies in the browser. **Local**, in this case, means it is local to the browser itself. Take a look at this link to better understand how local storage works:
 
 https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage
 
